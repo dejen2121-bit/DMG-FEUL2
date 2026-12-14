@@ -1228,5 +1228,16 @@ footer {
         padding: 35px 6% 20px;
     }
 }
-
+.footer-social span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border: 1px solid #ffc107;
+    border-radius: 50%;
+    color: #ffc107;
+    font-size: 22px;
+    font-weight: bold;
+}
 
